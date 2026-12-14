@@ -80,6 +80,14 @@ export default function Navbar({ setCategoryFilter }) {
           </NavLink>
 
           <NavLink
+            to="/pet-health"
+            className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`}
+            onClick={closeMenuAndScrollTop}
+          >
+            Pet Health
+          </NavLink>
+
+          <NavLink
             to="/adoption"
             className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`}
             onClick={closeMenuAndScrollTop}

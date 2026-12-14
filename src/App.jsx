@@ -7,6 +7,8 @@ import PetsPage from './pages/PetsPage';
 import MatchPage from './pages/MatchPage';
 import AdoptionPage from './pages/AdoptionPage';
 import FavoritesPage from './pages/FavoritesPage';
+import PetHealthPage from './pages/PetHealthPage';
+import PetHealthAssistantPage from './pages/PetHealthAssistantPage';
 import NotFoundPage from './pages/NotFoundPage';
 import PetDetailsModal from './pages/PetDetailsModal';
 import { useApp } from './context/AppContext';
@@ -103,6 +105,8 @@ export default function App() {
               />
             }
           />
+          <Route path="/pet-health" element={<PetHealthPage />} />
+          <Route path="/health-check" element={<PetHealthAssistantPage />} />
           <Route path="/home" element={<Navigate to="/" replace />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>

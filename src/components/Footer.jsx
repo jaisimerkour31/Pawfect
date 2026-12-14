@@ -57,21 +57,18 @@ export default function Footer({ setCategoryFilter }) {
             <li>
               <Link to="/pets" onClick={() => handleCategoryNav('Rabbit')}>🐰 Adopt a Rabbit</Link>
             </li>
-            <li>
-              <Link to="/pets" onClick={() => handleCategoryNav('Bird')}>🐦 Adopt a Bird</Link>
-            </li>
-            <li>
-              <Link to="/pets" onClick={() => handleCategoryNav('Hamster')}>🐹 Adopt a Hamster</Link>
-            </li>
-            <li>
-              <Link to="/pets" onClick={() => handleCategoryNav('Turtle')}>🐢 Adopt a Turtle</Link>
-            </li>
           </ul>
         </div>
 
         <div className="footer-col">
           <h4>Support & Care</h4>
           <ul>
+            <li>
+              <Link to="/pet-health" onClick={scrollToTop}>Pet Health & Nutrition Planner</Link>
+            </li>
+            <li>
+              <Link to="/health-check" onClick={scrollToTop}>Pet Health Assistant</Link>
+            </li>
             <li>
               <Link to="/match" onClick={scrollToTop}>Matchmaking Guide</Link>
             </li>

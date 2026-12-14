@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@google/genai": "^3.8.0",
     "@reduxjs/toolkit": "^2.13.0",
     "lucide-react": "^1.16.0",
     "react": "^19.0.0",
